@@ -1,5 +1,7 @@
 I choose to make A website that offers an outfit service for school kids. I narrowed the topic to elementary school girls.
 ![画板 1@0 5x](https://github.com/gracesong617/Class-Grace-CL/assets/143944107/143cd702-4c69-4a53-bf97-b63e96cd221e)
+
+
 I used AI to draw the basic wireframe.
 
 I chose pink as the main color of the website, which I think will be more in line with the preferences of elementary school girls. I mainly made three parts for the web page.
