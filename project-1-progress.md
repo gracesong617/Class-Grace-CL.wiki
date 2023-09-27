@@ -4,9 +4,11 @@ Cover page
 ![](https://github.com/gracesong617/Class-Grace-CL/blob/main/media/Untitled%20(Draft)-1.jpg)
 Use different buttons to switch pages.
 
+
 Make page
 ![](https://github.com/gracesong617/Class-Grace-CL/blob/main/media/Untitled%20(Draft)-2.jpg)
 Use the data in json to make a drop-down menu and display the image on the right.
+
 
 Finish page
 ![](https://github.com/gracesong617/Class-Grace-CL/blob/main/media/Untitled%20(Draft)-3%202.jpg)
